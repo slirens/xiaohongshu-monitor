@@ -1,14 +1,14 @@
-# Xiaohongshu Monitor
+# Xiaohongshu Monitor · Social Listening & Excel Reports
 
 <img src="design/v2/logo/xhs-monitor-logo-128.png" width="56" height="56" alt="Xiaohongshu Monitor">
 
 [简体中文](README.md) · English
 
-Xiaohongshu Monitor is a social listening tool for Xiaohongshu (REDnote). Search notes by keyword and publication date, then export titles, text, original post links, and engagement counts to Excel (.xlsx). Import a previous report to track changes in likes, saves, and comments on the same notes.
+Monitor keywords and analyze discussions on Xiaohongshu (REDnote / XHS). Search notes by multiple keywords and publication date, then export titles, text, original post links, and engagement counts to Excel (.xlsx). Import a previous report to track changes in likes, saves, and comments on the same notes.
 
 Use an optional AI API from OpenAI, Claude, Gemini, DeepSeek, Kimi, GLM, or Qwen, and customize sentiment analysis, topic summaries, and workbook structure with a Markdown template. Desktop apps are available for Windows, macOS, and Linux, with a preview HUAWEI Browser extension for HarmonyOS PCs.
 
-[Download the latest version](#download) · [Built-in analysis template](#built-in-analysis-framework) · [Report an issue](https://github.com/slirens/xiaohongshu-monitor/issues)
+[Download the latest version](#download) · [See an Excel report example](#excel-report-example) · [Built-in analysis template](#built-in-analysis-framework) · [Report an issue](https://github.com/slirens/xiaohongshu-monitor/issues)
 
 **For lawful, noncommercial use only.** Automated browsing may trigger [platform restrictions](#permitted-use-and-platform-restrictions).
 
@@ -24,6 +24,18 @@ Use an optional AI API from OpenAI, Claude, Gemini, DeepSeek, Kimi, GLM, or Qwen
 The Windows edition requires Windows 10 or later and supports Microsoft Edge, Google Chrome, and the Chromium engine in 360 browsers. The macOS edition requires macOS 14 or later and uses Safari.
 
 The Windows installers are Authenticode-unsigned. The macOS apps are ad-hoc signed and have not been notarized by Apple. Your operating system may show a security prompt on first launch.
+
+## Excel report example
+
+For example, search for “羊绒衫” (cashmere sweaters) and export your first report. On your next run, select **Continue monitoring**, load the workbook, and adjust the keywords and dates as needed. The new workbook summarizes newly found notes and records engagement changes for notes the app successfully revisits.
+
+The figures below are fictional and show a comparison for one note. The workbook records these values for each note in the overview and date sheets.
+
+| Metric | Previous | Current | Change | Change (%) |
+| --- | ---: | ---: | ---: | ---: |
+| Likes | 120 | 150 | +30 | +25% |
+| Saves | 20 | 28 | +8 | +40% |
+| Comments | 10 | 15 | +5 | +50% |
 
 ## What's new in v1.1.2
 

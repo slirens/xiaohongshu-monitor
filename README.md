@@ -1,14 +1,14 @@
-# 小红书舆情监控
+# 小红书舆情监控 · 关键词监测与 Excel 报告
 
 <img src="design/v2/logo/xhs-monitor-logo-128.png" width="56" height="56" alt="小红书舆情监控">
 
 简体中文 · [English](README.en.md)
 
-小红书（Xiaohongshu / REDnote）笔记与舆情监测工具。按关键词和发布日期检索笔记，把标题、正文、原文地址及互动数据导出到 Excel（.xlsx）。导入历史报告继续监控，可对比同一篇笔记的点赞、收藏和评论数变化。
+用于小红书（Xiaohongshu / REDnote / XHS）关键词监控、笔记采集和舆情分析。按多个关键词和发布日期检索笔记，将标题、正文、原文链接和互动数据导出为 Excel（.xlsx）。导入历史报告继续监控，可对比同一篇笔记的点赞、收藏和评论数变化。
 
 可接入 OpenAI、Claude、Gemini、DeepSeek、Kimi、GLM 或 Qwen，用 Markdown 模板定制情绪分析、议题归纳和 Excel 报告结构。提供 Windows、macOS 和 Linux 桌面版，以及鸿蒙电脑华为浏览器扩展预览版。
 
-[下载最新版本](#下载) · [内置分析模板](#内置舆情分析框架) · [报告问题](https://github.com/slirens/xiaohongshu-monitor/issues)
+[下载最新版本](#下载) · [查看 Excel 报告示例](#excel-报告示例) · [内置分析模板](#内置舆情分析框架) · [报告问题](https://github.com/slirens/xiaohongshu-monitor/issues)
 
 ## 使用范围与平台风险
 
@@ -28,6 +28,18 @@
 Windows 版要求 Windows 10 或更新版本，支持 Microsoft Edge、Google Chrome 和 360 系列浏览器的 Chromium 极速模式。macOS 版要求 macOS 14 或更新版本，并使用 Safari。
 
 Windows 安装程序未做 Authenticode 签名。macOS 应用使用临时签名，未经过 Apple 公证。首次打开时，系统可能提示安全确认。
+
+## Excel 报告示例
+
+例如，先检索「羊绒衫」并导出第一份报告。下次选择「继续监控」，载入这份 Excel，可以调整关键词和日期。新工作簿会汇总当次新发现的笔记，并记录成功复查的旧笔记在两次监控间的互动变化。
+
+以下用虚构数据展示一篇笔记的对比结果。实际报告在总表和日期分表中按笔记记录这些数值。
+
+| 指标 | 上次 | 本次 | 增减 | 涨幅 |
+| --- | ---: | ---: | ---: | ---: |
+| 点赞 | 120 | 150 | +30 | +25% |
+| 收藏 | 20 | 28 | +8 | +40% |
+| 评论 | 10 | 15 | +5 | +50% |
 
 ## v1.1.2 更新 · What's new
 
