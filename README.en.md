@@ -4,7 +4,13 @@
 
 [简体中文](README.md) · English
 
-A desktop tool for Windows, macOS, and Linux, with a preview extension for HUAWEI Browser on HarmonyOS PCs. It collects Xiaohongshu notes by keyword and publication date and exports Excel reports using Markdown templates. It supports OpenAI, Claude, Gemini, DeepSeek, Kimi, GLM, and Qwen.
+Xiaohongshu Monitor is a social listening tool for Xiaohongshu (REDnote). Search notes by keyword and publication date, then export titles, text, original post links, and engagement counts to Excel (.xlsx). Import a previous report to track changes in likes, saves, and comments on the same notes.
+
+Use an optional AI API from OpenAI, Claude, Gemini, DeepSeek, Kimi, GLM, or Qwen, and customize sentiment analysis, topic summaries, and workbook structure with a Markdown template. Desktop apps are available for Windows, macOS, and Linux, with a preview HUAWEI Browser extension for HarmonyOS PCs.
+
+[Download the latest version](#download) · [Built-in analysis template](#built-in-analysis-framework) · [Report an issue](https://github.com/slirens/xiaohongshu-monitor/issues)
+
+**For lawful, noncommercial use only.** Automated browsing may trigger [platform restrictions](#permitted-use-and-platform-restrictions).
 
 ## Download
 

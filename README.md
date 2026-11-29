@@ -4,13 +4,17 @@
 
 简体中文 · [English](README.en.md)
 
+小红书（Xiaohongshu / REDnote）笔记与舆情监测工具。按关键词和发布日期检索笔记，把标题、正文、原文地址及互动数据导出到 Excel（.xlsx）。导入历史报告继续监控，可对比同一篇笔记的点赞、收藏和评论数变化。
+
+可接入 OpenAI、Claude、Gemini、DeepSeek、Kimi、GLM 或 Qwen，用 Markdown 模板定制情绪分析、议题归纳和 Excel 报告结构。提供 Windows、macOS 和 Linux 桌面版，以及鸿蒙电脑华为浏览器扩展预览版。
+
+[下载最新版本](#下载) · [内置分析模板](#内置舆情分析框架) · [报告问题](https://github.com/slirens/xiaohongshu-monitor/issues)
+
 ## 使用范围与平台风险
 
 **仅限合法、非商业使用。** 本项目公开源码，供个人学习、研究和测试等非商业用途。严禁用于违法活动或商业营利。使用前，请确认你有权访问及处理相关内容，并遵守适用法律和小红书的平台规则。
 
 **自动化浏览可能触发账号安全措施。** 小红书可能将自动化浏览识别为异常行为，发出账号警告、要求验证或限制访问。根据平台提示，多次违规可能影响账号权益和流量。收到警告或遇到限制时，请停止任务并按平台指引处理。
-
-提供 Windows、macOS、Linux 桌面版和鸿蒙电脑华为浏览器扩展预览版。按关键词和发布日期采集笔记，用 Markdown 模板导出 Excel。支持 OpenAI、Claude、Gemini、DeepSeek、Kimi、GLM 与 Qwen。
 
 ## 下载
 
