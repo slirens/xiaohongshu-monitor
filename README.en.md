@@ -21,9 +21,25 @@ Use an optional AI API from OpenAI, Claude, Gemini, DeepSeek, Kimi, GLM, or Qwen
 | Linux | [DEB x64](https://github.com/slirens/xiaohongshu-monitor/releases/download/v1.1.2/xiaohongshu-monitor-v1.1.2-linux-amd64.deb) | [v1.1.2](https://github.com/slirens/xiaohongshu-monitor/releases/tag/v1.1.2) |
 | HarmonyOS PC | [HUAWEI Browser extension ZIP (preview)](https://github.com/slirens/xiaohongshu-monitor/releases/download/v1.1.2/xiaohongshu-monitor-v1.1.2-harmonyos-browser.zip) | [v1.1.2](https://github.com/slirens/xiaohongshu-monitor/releases/tag/v1.1.2) |
 
-The Windows edition requires Windows 10 or later and supports Microsoft Edge, Google Chrome, and the Chromium engine in 360 browsers. The macOS edition requires macOS 14 or later and uses Safari.
+[Download the SHA-256 checksums](https://github.com/slirens/xiaohongshu-monitor/releases/download/v1.1.2/SHA256SUMS.txt) and compare the checksum of your downloaded file with its entry.
 
 The Windows installers are Authenticode-unsigned. The macOS apps are ad-hoc signed and have not been notarized by Apple. Your operating system may show a security prompt on first launch.
+
+### Quick start
+
+1. **Install and open.** Choose the package or extension that matches your system and processor. See the platform instructions below.
+2. **Run a search.** In **New monitoring**, enter one keyword, select a date range, and choose **Start monitoring**. If prompted, sign in to Xiaohongshu in the browser window or tab that opens, then follow the app's instructions to continue. Separate multiple keywords with spaces.
+3. **Open the Excel report.** After the run, open the desktop app's report folder or select **Download Excel** in the HUAWEI Browser extension. AI analysis is optional. To enable it, select a provider and enter its API key in **More settings**. The app sends note excerpts and data needed for the summary to that provider.
+
+<details>
+<summary>Installation and first launch by platform</summary>
+
+- **Windows.** On Windows 10 or later, use Setup x64 on an x64 system or Setup x86 on 32-bit Windows. Open the app from the Start menu. It supports Microsoft Edge, Google Chrome, and the Chromium mode in 360 browsers. Uninstall from Settings → Apps.
+- **macOS.** On macOS 14 or later, choose the DMG for your processor and drag the app to Applications. In Safari Settings → Advanced, enable features for web developers. In Develop → Developer Settings, enable **Allow JavaScript from Apple Events**. Allow the app to control Safari when macOS asks.
+- **Linux.** On Ubuntu 22.04 or 24.04 Desktop (x64), install Google Chrome. Open the DEB with your software installer or run `sudo apt install ./xiaohongshu-monitor-v1.1.2-linux-amd64.deb`, then open the app from the applications menu. APT will ask for downgrade confirmation if a previously released package with a higher version number is installed.
+- **HarmonyOS PC (extension preview).** Use HarmonyOS 6.0 or later and HUAWEI Browser 5.1.10.300 or later. Extract the ZIP, open Manage extensions, and load the folder containing `manifest.json`. Open the workbench from the extension and leave it open while monitoring. [Extension installation guide](harmonyos/README.md)
+
+</details>
 
 ## Excel report example
 
@@ -79,32 +95,24 @@ Desktop reports are written to the local `reports` folder. The browser extension
 
 ### Linux
 
-On Ubuntu 22.04 or 24.04 Desktop (x64), install Google Chrome, then open the DEB with your software installer or run `sudo apt install ./xiaohongshu-monitor-v1.1.2-linux-amd64.deb`. Open **Xiaohongshu Monitor** from the applications menu and sign in when the dedicated browser opens on the first run. Reports are saved to `~/.local/share/xiaohongshu-monitor/reports` by default.
-
-APT will ask for downgrade confirmation if a previously released package with a higher version number is installed.
-
 To build from source, use amd64 Linux, `dpkg-deb`, and the official Node.js 24 LTS distribution with npm. Run `bash linux/build-deb.sh` from the repository root.
+
+Reports are saved to `~/.local/share/xiaohongshu-monitor/reports` by default.
 
 ### HarmonyOS PC
 
-Extract the ZIP and load the folder containing `manifest.json` from Manage extensions in HUAWEI Browser. Use HarmonyOS 6.0 or later and HUAWEI Browser 5.1.10.300 or later. [Installation and build instructions](harmonyos/README.md)
+See the [installation and build guide](harmonyos/README.md) to build the extension from source.
 
 ### macOS
-
-Open the DMG for your Mac's processor and drag the app to Applications. In Safari Settings → Advanced, enable features for web developers. In Develop → Developer Settings, enable **Allow JavaScript from Apple Events**. Allow the app to control Safari when macOS asks, then follow the app's prompt to sign in.
 
 To build from source, install the Xcode Command Line Tools and the official Node.js 24 LTS distribution with npm. Run `bash macos/build.sh` from the repository root. The app is built in `macos-output`, and reports are stored in `~/Library/Application Support/Xiaohongshu Monitor/reports`.
 
 ### Windows
 
-Download Setup x64 for 64-bit Windows or Setup x86 for 32-bit Windows. Run the installer, then launch **Xiaohongshu Monitor** from the Start menu. Uninstall it from Settings → Apps.
-
 To build from source, have Microsoft Edge or Google Chrome available and use Node.js with npm for the target architecture. Run the command for your architecture from the repository directory.
 
 - Use Node.js 24 LTS for x64 and run `pwsh -File .\build.ps1`.
 - Use 32-bit Node.js 22 LTS for x86 and run `pwsh -File .\build.ps1 -Architecture x86 -OutputDirectory .\dist\windows-x86 -Node "C:\tools\node-x86\node.exe"`. Replace the example Node.js path with your own.
-
-Sign in when the app opens its browser window. Separate keywords with spaces. For AI analysis, select a provider in More Settings and enter its API key. Enabling AI analysis sends note excerpts and the data needed for the report summary to the selected provider.
 
 ## Continue monitoring
 

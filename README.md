@@ -25,9 +25,25 @@
 | Linux | [DEB x64](https://github.com/slirens/xiaohongshu-monitor/releases/download/v1.1.2/xiaohongshu-monitor-v1.1.2-linux-amd64.deb) | [v1.1.2](https://github.com/slirens/xiaohongshu-monitor/releases/tag/v1.1.2) |
 | 鸿蒙电脑 | [华为浏览器扩展 ZIP（预览）](https://github.com/slirens/xiaohongshu-monitor/releases/download/v1.1.2/xiaohongshu-monitor-v1.1.2-harmonyos-browser.zip) | [v1.1.2](https://github.com/slirens/xiaohongshu-monitor/releases/tag/v1.1.2) |
 
-Windows 版要求 Windows 10 或更新版本，支持 Microsoft Edge、Google Chrome 和 360 系列浏览器的 Chromium 极速模式。macOS 版要求 macOS 14 或更新版本，并使用 Safari。
+[下载 SHA-256 校验文件](https://github.com/slirens/xiaohongshu-monitor/releases/download/v1.1.2/SHA256SUMS.txt)，将下载文件的 SHA-256 与对应记录比对。
 
 Windows 安装程序未做 Authenticode 签名。macOS 应用使用临时签名，未经过 Apple 公证。首次打开时，系统可能提示安全确认。
+
+### 首次使用
+
+1. **安装并打开。** 从上表选择与系统和处理器相符的安装包或扩展。各平台的安装步骤见下方。
+2. **运行一次监控。** 在「新建监控」输入一个关键词并选择日期范围，点击「开始监控」。如有登录提示，在打开的浏览器窗口或标签页登录小红书，再按程序提示继续。多个关键词用空格分隔。
+3. **查看 Excel。** 任务完成后，打开桌面程序的报告目录，或在华为浏览器扩展中点击「下载 Excel」。AI 分析可选。如需启用，在「更多设置」选择服务商并输入 API 密钥。程序会向该服务商发送笔记片段和生成总结所需的数据。
+
+<details>
+<summary>各平台安装与首次启动</summary>
+
+- **Windows**。使用 Windows 10 或更新版本。x64 系统选 Setup x64，32 位系统选 Setup x86。安装后从开始菜单打开程序。支持 Microsoft Edge、Google Chrome 和 360 系列浏览器的 Chromium 极速模式。可从 Windows「设置 → 应用」卸载。
+- **macOS**。使用 macOS 14 或更新版本。按芯片选择 DMG，把应用拖入「应用程序」。在 Safari「设置 → 高级」显示网页开发者功能，再从「开发 → 开发者设置」开启「允许来自 Apple 事件的 JavaScript」。按 macOS 提示允许应用控制 Safari。
+- **Linux**。使用 Ubuntu 22.04 或 24.04 桌面版（x64），并安装 Google Chrome。用软件安装器打开 DEB，或执行 `sudo apt install ./xiaohongshu-monitor-v1.1.2-linux-amd64.deb`，再从应用菜单打开程序。若已安装版本号较高的旧包，APT 会提示确认降级。
+- **鸿蒙电脑（扩展预览）**。使用 HarmonyOS 6.0 及以上和华为浏览器 5.1.10.300 及以上。解压 ZIP，在「管理扩展程序」加载含 `manifest.json` 的文件夹，由扩展打开工作台并保持工作台开启。 [扩展安装说明](harmonyos/README.md)
+
+</details>
 
 ## Excel 报告示例
 
@@ -77,32 +93,24 @@ Windows 安装程序未做 Authenticode 签名。macOS 应用使用临时签名�
 
 ### Linux
 
-在 Ubuntu 22.04 或 24.04 桌面版（x64）安装 Google Chrome 后，用软件安装器打开 DEB，或执行 `sudo apt install ./xiaohongshu-monitor-v1.1.2-linux-amd64.deb`。安装后从应用菜单打开「小红书舆情监控」，首次采集在程序打开的浏览器窗口完成登录。报告默认保存在 `~/.local/share/xiaohongshu-monitor/reports`。
-
-如果系统里已安装版本号更高的旧版，APT 会提示确认降级。
-
 从源码构建需要 amd64 Linux、`dpkg-deb` 和官方 Node.js 24 LTS（含 npm）。在仓库目录执行 `bash linux/build-deb.sh`。
+
+报告默认保存在 `~/.local/share/xiaohongshu-monitor/reports`。
 
 ### 鸿蒙电脑
 
-解压扩展 ZIP，在华为浏览器的「管理扩展程序」加载含有 `manifest.json` 的文件夹。使用 HarmonyOS 6.0 或更新版本及华为浏览器 5.1.10.300 或更新版本。详细操作和源码构建命令见鸿蒙电脑扩展说明。 [安装与构建](harmonyos/README.md)
+扩展的源码构建命令见[安装与构建说明](harmonyos/README.md)。
 
 ### macOS
-
-打开对应芯片的 DMG，将应用拖入「应用程序」。在 Safari「设置 → 高级」显示网页开发者功能，然后在「开发 → 开发者设置」打开「允许来自 Apple 事件的 JavaScript」。在 macOS 的权限提示中允许应用控制 Safari。按应用提示在监控窗口完成登录。
 
 从源码构建需要 macOS、Xcode Command Line Tools 和官方 Node.js 24 LTS（含 npm）。在仓库根目录执行 `bash macos/build.sh`，应用生成在 `macos-output`。报告生成在 `~/Library/Application Support/Xiaohongshu Monitor/reports`。
 
 ### Windows
 
-64 位 Windows 下载 Setup x64，32 位 Windows 下载 Setup x86。运行安装程序，再从开始菜单打开「小红书舆情监控」。可通过 Windows「设置 → 应用」卸载。
-
 从源码构建时，安装 Microsoft Edge 或 Google Chrome，准备对应架构的 Node.js（含 npm），然后在仓库目录执行以下命令。
 
 - x64 使用 Node.js 24 LTS，执行 `pwsh -File .\build.ps1`。
 - x86 使用 Node.js 22 LTS 的 32 位版本，执行 `pwsh -File .\build.ps1 -Architecture x86 -OutputDirectory .\dist\windows-x86 -Node "C:\tools\node-x86\node.exe"`。将示例中的 Node.js 路径换成实际路径。
-
-首次运行在程序打开的浏览器窗口完成登录。多个关键词用空格分隔。需要 AI 分析时，在「更多设置」选择服务商并输入相应 API 密钥。开启 AI 分析会向所选平台发送笔记片段及报告总结所需的数据。
 
 ## 继续监控
 
