@@ -128,4 +128,10 @@ Windows 安装程序未做 Authenticode 签名。macOS 应用使用临时签名�
 
 ## 许可证
 
-本项目采用 PolyForm Noncommercial License 1.0.0，见 [LICENSE](LICENSE)。
+本项目采用项目专用的非商业许可。 [完整许可条款](LICENSE)
+
+依本许可通过公开源码仓库分发本项目代码（包括修改版和衍生作品）时，必须在该仓库首页显示的 README 主标题下方第一段，标明原项目并提供可点击的链接。没有主标题时，放在 README 开头的独立第一段。
+
+```markdown
+原项目 · [小红书舆情监控](https://github.com/slirens/xiaohongshu-monitor)
+```

@@ -126,4 +126,10 @@ With Latest sorting and Scroll to bottom selected, the app finishes scanning the
 
 ## License
 
-The project is available under the PolyForm Noncommercial License 1.0.0. See [LICENSE](LICENSE).
+The project uses its own noncommercial license. [Full license terms](LICENSE)
+
+When publicly distributing this project's code under this license in a source-code repository, including modified versions and derivative works, you must identify the original project and add a clickable link in the first paragraph immediately below the main title of the README displayed on the repository homepage. If the README has no main title, put the link in a standalone first paragraph at the start.
+
+```markdown
+Original project · [Xiaohongshu Monitor](https://github.com/slirens/xiaohongshu-monitor)
+```
