@@ -4,11 +4,15 @@
 
 简体中文 · [English](README.en.md)
 
-用于小红书（Xiaohongshu / REDnote / XHS）关键词监控、笔记采集和舆情分析。按多个关键词和发布日期检索笔记，将标题、正文、原文链接和互动数据导出为 Excel（.xlsx）。导入历史报告继续监控，可对比同一篇笔记的点赞、收藏和评论数变化。
+按关键词和发布日期检索小红书（Xiaohongshu / REDnote / XHS）笔记，导出 Excel，并用历史报告对比同一篇笔记的点赞、收藏和评论变化。
 
-可接入 OpenAI、Claude、Gemini、DeepSeek、Kimi、GLM 或 Qwen，用 Markdown 模板定制情绪分析、议题归纳和 Excel 报告结构。提供 Windows、macOS 和 Linux 桌面版，以及鸿蒙电脑华为浏览器扩展预览版。
+[**下载安装**](#下载) · [**查看 Excel 报告示例**](#excel-报告示例) · [内置分析模板](#内置舆情分析框架) · [报告问题](https://github.com/slirens/xiaohongshu-monitor/issues)
 
-[下载最新版本](#下载) · [查看 Excel 报告示例](#excel-报告示例) · [内置分析模板](#内置舆情分析框架) · [报告问题](https://github.com/slirens/xiaohongshu-monitor/issues)
+提供 Windows、macOS、Linux 桌面版和鸿蒙电脑华为浏览器扩展（预览）。AI 分析可选，可用 Markdown 模板定制报告。
+
+**仅限合法、非商业使用。** 自动化浏览可能触发[平台安全措施](#使用范围与平台风险)。
+
+![v1.1.1 Windows 新建监控界面](design/v2/screenshots/windows/1080x660/zh-CN/FA-01.png)
 
 ## 使用范围与平台风险
 
@@ -47,6 +51,8 @@ Windows 安装程序未做 Authenticode 签名。macOS 应用使用临时签名�
 
 ## Excel 报告示例
 
+Excel 报告可包含笔记标题、正文、原文链接和互动数据。
+
 例如，先检索「羊绒衫」并导出第一份报告。下次选择「继续监控」，载入这份 Excel，可以调整关键词和日期。新工作簿会汇总当次新发现的笔记，并记录成功复查的旧笔记在两次监控间的互动变化。
 
 以下用虚构数据展示一篇笔记的对比结果。实际报告在总表和日期分表中按笔记记录这些数值。
@@ -64,11 +70,11 @@ Windows 安装程序未做 Authenticode 签名。macOS 应用使用临时签名�
 
 界面按系统显示语言选择简体中文或英文，华为浏览器扩展跟随浏览器语言。
 
-![v1.1.1 Windows 新建监控界面](design/v2/screenshots/windows/1080x660/zh-CN/FA-01.png)
-
 [查看 v1.1.1 界面设计参考图](design/v2/reference/F1A-苹果基准-完整版.png)
 
 ## 内置舆情分析框架
+
+可接入 OpenAI、Claude、Gemini、DeepSeek、Kimi、GLM 或 Qwen，用 Markdown 模板定制情绪分析、议题归纳和 Excel 报告结构。
 
 [下载内置 Markdown 模板](https://github.com/slirens/xiaohongshu-monitor/releases/download/v1.1.2/analysis-template.md) · [查看模板源码](报告生成模板.md)
 

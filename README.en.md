@@ -4,13 +4,15 @@
 
 [简体中文](README.md) · English
 
-Monitor keywords and analyze discussions on Xiaohongshu (REDnote / XHS). Search notes by multiple keywords and publication date, then export titles, text, original post links, and engagement counts to Excel (.xlsx). Import a previous report to track changes in likes, saves, and comments on the same notes.
+Search Xiaohongshu (REDnote / XHS) notes by keyword and publication date, export to Excel, and use a previous report to compare likes, saves, and comments on the same notes.
 
-Use an optional AI API from OpenAI, Claude, Gemini, DeepSeek, Kimi, GLM, or Qwen, and customize sentiment analysis, topic summaries, and workbook structure with a Markdown template. Desktop apps are available for Windows, macOS, and Linux, with a preview HUAWEI Browser extension for HarmonyOS PCs.
+[**Download and install**](#download) · [**See an Excel report example**](#excel-report-example) · [Built-in analysis template](#built-in-analysis-framework) · [Report an issue](https://github.com/slirens/xiaohongshu-monitor/issues)
 
-[Download the latest version](#download) · [See an Excel report example](#excel-report-example) · [Built-in analysis template](#built-in-analysis-framework) · [Report an issue](https://github.com/slirens/xiaohongshu-monitor/issues)
+Available for Windows, macOS, and Linux, with a preview HUAWEI Browser extension for HarmonyOS PCs. AI analysis is optional, and Markdown templates let you customize reports.
 
 **For lawful, noncommercial use only.** Automated browsing may trigger [platform restrictions](#permitted-use-and-platform-restrictions).
+
+![v1.1.1 Windows task setup](design/v2/screenshots/windows/1080x660/en/FA-01.png)
 
 ## Download
 
@@ -43,6 +45,8 @@ The Windows installers are Authenticode-unsigned. The macOS apps are ad-hoc sign
 
 ## Excel report example
 
+Excel reports can include note titles, text, original post links, and engagement counts.
+
 For example, search for “羊绒衫” (cashmere sweaters) and export your first report. On your next run, select **Continue monitoring**, load the workbook, and adjust the keywords and dates as needed. The new workbook summarizes newly found notes and records engagement changes for notes the app successfully revisits.
 
 The figures below are fictional and show a comparison for one note. The workbook records these values for each note in the overview and date sheets.
@@ -60,11 +64,11 @@ The figures below are fictional and show a comparison for one note. The workbook
 
 The desktop apps follow the system display language, and the HarmonyOS extension follows the browser language.
 
-![v1.1.1 Windows task setup](design/v2/screenshots/windows/1080x660/en/FA-01.png)
-
 [View the v1.1.1 interface design reference](design/v2/reference/F1A-苹果基准-完整版.png)
 
 ## Built-in analysis framework
+
+Use an optional AI API from OpenAI, Claude, Gemini, DeepSeek, Kimi, GLM, or Qwen. A Markdown template lets you customize sentiment analysis, topic summaries, and workbook structure.
 
 [Download the built-in Markdown template](https://github.com/slirens/xiaohongshu-monitor/releases/download/v1.1.2/analysis-template.md) · [View source](报告生成模板.md)
 
